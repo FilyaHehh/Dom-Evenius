@@ -60,6 +60,7 @@ button,input,select{font:inherit;color:inherit}
 .search{background:none;border:0;padding:0;width:22px;height:22px;color:var(--ink);cursor:pointer;display:block}
 .search svg{width:22px;height:22px;display:block}
 .topbar__info{display:flex;gap:40px;font-size:15px;line-height:20px;color:var(--ink)}
+.site-header{position: sticky; top: 0; z-index: 1000;}
 .nav{background:var(--red);color:var(--bg);height:40px;position:relative;z-index:20}
 .nav__in{height:40px;display:grid;grid-template-columns:153px 153px 153px 293px 153px 153px 153px;
   justify-content:center;align-items:center;text-align:center;font-size:15px;line-height:20px}
