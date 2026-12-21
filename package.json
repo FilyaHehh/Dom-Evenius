@@ -1,0 +1,21 @@
+{
+  "name": "dom-eveniusa",
+  "version": "1.0.0",
+  "description": "Сайт культурного пространства «Дом Эвениуса» — музей-театр и кафе в Нижнем Новгороде",
+  "private": true,
+  "scripts": {
+    "start": "webpack serve --mode development --open",
+    "build": "webpack --mode production",
+    "pages": "python3 tools/build_pages.py"
+  },
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "copy-webpack-plugin": "^14.0.0",
+    "css-loader": "^7.1.5",
+    "html-webpack-plugin": "^5.6.8",
+    "mini-css-extract-plugin": "^2.10.2",
+    "webpack": "^5.114.1",
+    "webpack-cli": "^7.3.3",
+    "webpack-dev-server": "^6.4.1"
+  }
+}
