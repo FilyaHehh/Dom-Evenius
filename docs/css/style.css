@@ -70,7 +70,7 @@ button,input,select{font:inherit;color:inherit}
 
 /* ---------- Hero ---------- */
 .hero{height:700px;background:center/cover no-repeat;display:flex;align-items:center;justify-content:center;padding:0 20px}
-.hbox{width:790px;max-width:100%;background:var(--bg);padding:16px 22px}
+.hbox{width:900px;max-width:100%;background:var(--bg);padding:16px 22px}
 .hbox__t1{border-top:1px solid var(--line);border-bottom:1px solid var(--line);height:115px;display:flex;align-items:center;justify-content:center}
 .hbox h1{font:400 64px/1 var(--serif);color:var(--red);text-transform:uppercase;text-align:center}
 .hbox__t2{border-bottom:1px solid var(--line);height:66px;display:flex;align-items:center;justify-content:center;
